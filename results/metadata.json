@@ -1,0 +1,53 @@
+{
+  "source": "ucimlrepo: UCI ID 165",
+  "selected": "Gradient Boosting",
+  "train_rows": 823,
+  "test_rows": 207,
+  "bounds": {
+    "Cement": [
+      102.0,
+      540.0
+    ],
+    "Blast Furnace Slag": [
+      0.0,
+      359.4
+    ],
+    "Fly Ash": [
+      0.0,
+      200.1
+    ],
+    "Water": [
+      121.8,
+      247.0
+    ],
+    "Superplasticizer": [
+      0.0,
+      32.2
+    ],
+    "Coarse Aggregate": [
+      801.0,
+      1134.3
+    ],
+    "Fine Aggregate": [
+      594.0,
+      992.6
+    ],
+    "Age": [
+      1.0,
+      365.0
+    ]
+  },
+  "example": {
+    "Cement": 540.0,
+    "Blast Furnace Slag": 0.0,
+    "Fly Ash": 0.0,
+    "Water": 162.0,
+    "Superplasticizer": 2.5,
+    "Coarse Aggregate": 1040.0,
+    "Fine Aggregate": 676.0,
+    "Age": 28.0
+  },
+  "estimated_MPa": 79.5930481569954,
+  "python": "3.13.18",
+  "sklearn": "1.6.1"
+}
